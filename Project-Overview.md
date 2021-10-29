@@ -1,23 +1,45 @@
-## Overview
-<!---
-Please add which option you've selected and a brief description of your proposed idea for the course project.
--->
-### Option 2 model: Posture detection and warning system.<br>
-### Description: <br>
-The proposed system would detect if a person is hunching or slouching while sitting at work and alerts the user after a user-defined period of bad posture (POBP). Prolonged hunching can cause a human’s back, core, and abdominal muscles to become strained and painful, reducing their blood supply. The user has to maintain a healthy posture (like sitting upright). The system will also alert the user when he/she is inactive for a long period of time. Sitting for prolonged periods of time can trigger undesirable metabolic state changes. The alert reminds the user to do some physical movements like walking that will increase the level of physical activity.
+TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 
-## Project Members
-<!---
-Please add all group member's names, roles, and email addresses for each member in the project.
--->
-
-Rajat Chaple (Role: Application development) | Rajat.Chaple@colorado.edu <br>
-Sundar Krishnakumar (Role: Application development) | Sundar.Krishnakumar@colorado.edu
+# Overview
+TBD: Add your project overview, including goals and motivation.
+Include at least one block diagram showing all hardware components and interactions.
 
 
-## Schedule Page
-<!---
-Please include the URL to your project schedule page: "insert URL here".
--->
-Project schedule page: [Link](https://github.com/CU-ECEN-5823/ecen5823-courseproject-rajatchaple/wiki/Project-Schedule#project-backlog)
+# Target Build System
+TBD: Mention whether you plan to use buildroot or Yocto.
 
+# Hardware Platform
+TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
+
+TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+
+# Open Source Projects Used
+TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+# Previously Discussed Content
+TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+
+# New Content
+TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+
+# Shared Material
+TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+
+# Source Code Organization
+TBD: Modify the content below:
+
+Buildroot or Yocto Repository will be hosted at [TBD]
+
+ApplicationX code will be hosted in in a repository at [TBD]
+
+We request X additional repositories for application Y and Z.
+
+# Group Overview
+TBD: Fill in this section for group projects, delete it for individual projects
+
+## Team project members:
+
+TBD: list members.  List high level role in the project for each member
+
+# Schedule Page
+TBD: Include link to shared schedule wiki page below.
