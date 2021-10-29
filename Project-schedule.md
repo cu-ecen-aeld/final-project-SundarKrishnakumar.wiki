@@ -12,10 +12,7 @@
 
 | Target Milestone  | Status	        | Owner	              | Issue Link    | 
 | ----------------- | -------------     | -------------       | ------------- |
-| Week 1            | :heavy_check_mark:  | Sundar Krishnkumar  | [Design of Sensor 1 integration (IMU sensor)](https://github.com/CU-ECEN-5823/ecen5823-courseproject-rajatchaple/issues/1#issue-856073598)  |
-| Week 1	    | :heavy_check_mark:  | Rajat Chaple        | [Design of Sensor 2 integration (Proximity sensor)](https://github.com/CU-ECEN-5823/ecen5823-courseproject-rajatchaple/issues/1#issue-856073598)  |
-| Week 2            | :heavy_check_mark:  | Sundar Krishnkumar  | [System integration 1](https://github.com/CU-ECEN-5823/ecen5823-courseproject-rajatchaple/issues/2#issue-862199954)  |
-| Week 2	    | :heavy_check_mark:  | Rajat Chaple        | [System integration 2](https://github.com/CU-ECEN-5823/ecen5823-courseproject-rajatchaple/issues/2#issue-862199954)  |
-| Week 3            | :heavy_check_mark:  | Sundar Krishnkumar  | [Low power energy management tests](https://github.com/CU-ECEN-5823/ecen5823-courseproject-rajatchaple/issues/3)  |
-| Week 3	    | :heavy_check_mark:  | Rajat Chaple        | [Full system testing](https://github.com/CU-ECEN-5823/ecen5823-courseproject-rajatchaple/issues/3)  |
+| Week 1            | :x:  | Sundar Krishnkumar  | [TBD](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/1)  |
+| Week 1	    | :x:  | Rajat Chaple        | [TBD](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/1)  |
+
 
