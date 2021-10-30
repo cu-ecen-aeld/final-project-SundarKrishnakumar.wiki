@@ -1,9 +1,17 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions. <br>
-![Hardware Block diagram](HW_blockdiagram)
+
+Device drivers are common interfaces that provide communication between user space or any upper-layer code and the physical hardware. In Linux, commonly, device drivers are in the form of Loadable Kernel Modules (LKM). This project aims to document how the driver code re-usability can be improved and how to write decoupled driver code by using some features of Linux. The project uses 'SPI Device driver' as a case study to document the learnings.
+
+***Motivation***
+1. To understand the use of Device Tree (DT) in writing re-usable driver codes.
+2. To understand the use of Linux frameworks (e.g. SPI framework) in writing decoupled driver code.
+
+
+
+***Hardware Block Diagram*** <br>
+![Hardware Block Diagram](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/blob/master/images/aesd_fp_HW_blockdiagram.drawio.png)
+
+
 
 # Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
