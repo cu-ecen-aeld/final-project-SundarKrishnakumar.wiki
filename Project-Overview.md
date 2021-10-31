@@ -27,6 +27,7 @@ TBD: No plans to leverage open-source material. We will update the section as re
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
 ### Linux Device Drivers, 3rd edition
 Ch 3. Char Drivers
+
 Ch 6. Advanced Char Driver Operations
 aesdsocket and aesdchar components are going to be reused completely with slight modifications.
 
