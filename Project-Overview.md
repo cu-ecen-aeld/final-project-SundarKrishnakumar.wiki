@@ -25,22 +25,28 @@ TBD: No plans to leverage open-source material. We will update the section as re
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
-```### Linux Device Drivers, 3rd edition
+### Linux Device Drivers, 3rd edition
 Ch 3. Char Drivers
-Ch 6. Advanced Char Driver Operations```
+Ch 6. Advanced Char Driver Operations
+aesdsocket and aesdchar components are going to be reused completely with slight modifications.
 
 # New Content
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+1. Implementing Device Tree to eliminate hardware dependency
+1. Using SPI framework
 
 # Shared Material
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+NA
 
 # Source Code Organization
 TBD: Modify the content below:
 
 Buildroot or Yocto Repository will be hosted at [TBD]
+https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar
 
 ApplicationX code will be hosted in in a repository at [TBD]
+https://github.com/cu-ecen-aeld/final-project-rajatchaple
 
 We request X additional repositories for application Y and Z.
 
