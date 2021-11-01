@@ -15,7 +15,7 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Sundar              | [Using buildroot to build image](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/1) |
+| Sprint 1     | :x:  | Sundar              | [Using buildroot to build image](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/1) |
 | Sprint 1     | :x:       | Rajat | [SPI HW setup on BBB](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/2) |
 | Sprint 1     | :x:                | Rajat | [SPI character driver-Initial implementation](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/3) |
 | Sprint 1     | :x:                | Sundar| [SPI low level driver-Initial implementation](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/4) |
