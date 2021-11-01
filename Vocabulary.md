@@ -1,4 +1,4 @@
-## Vocabulary page for some jargon used in this project
+This page contains vocabulary for some jargon used in this project.
 |  | |
 | ---------------- | -------------      |
 | BBB     | Beagle Bone Black  | 
