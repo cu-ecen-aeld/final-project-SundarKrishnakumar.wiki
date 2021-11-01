@@ -40,8 +40,9 @@ aesdsocket and aesdchar components to be reused with slight modifications.
 
 
 # New Content
-1. Implementing Device Tree to eliminate hardware dependency
-1. Using SPI framework
+1. Generating Patch files to share Linux kernel modifications.
+2. Writing Device Tree Source files.
+3. Using the Linux SPI framework
 
 # Shared Material
 NA
@@ -51,10 +52,8 @@ NA
 Buildroot or Yocto Repository will be hosted at 
 https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Application/Driver code will be hosted in a repository at
 https://github.com/cu-ecen-aeld/final-project-rajatchaple
-
-We request X additional repositories for application Y and Z.
 
 # Group Overview
 ## Team project members:
