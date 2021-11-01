@@ -27,17 +27,12 @@ No plans to leverage open-source material. We will update the section as require
 
 # Previously Discussed Content
 ### Previous assignments
-Assignment 4 (Reusing Buildroot setup)
+Assignment 4 (Buildroot setup)
 
 ### Linux Device Drivers, 3rd edition
 Ch 3. Char Drivers
 
 Ch 6. Advanced Char Driver Operations
-
-### Reusing code
-aesdsocket and aesdchar components to be reused with slight modifications.
-
-
 
 # New Content
 1. Generating Patch files to share Linux kernel modifications.
