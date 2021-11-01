@@ -8,6 +8,6 @@
 | DT     |  Device Tree      | 
 | DTS     |  Device Tree Source File      | 
 | DTB     |  Device Tree Blob      | 
-| DTB     |  Device Tree Blob      | 
+
 
 
