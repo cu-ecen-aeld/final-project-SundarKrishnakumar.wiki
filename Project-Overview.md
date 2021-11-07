@@ -23,7 +23,14 @@ BeagleBone Black
 (Borrowed 1 board from the department)
 
 # Open Source Projects Used
-No plans to leverage open-source material. We will update the section as required.
+
+(The project re-uses or references some parts of these open-source resources.)
+
+ADC char driver - https://github.com/torvalds/linux/blob/master/drivers/iio/adc/mcp320x.c 
+
+BBB mcSPI driver - https://github.com/torvalds/linux/blob/master/drivers/spi/spi-omap2-mcspi.c
+
+spidev - https://github.com/torvalds/linux/blob/master/drivers/spi/spidev.c 
 
 # Previously Discussed Content
 ### Previous assignments
