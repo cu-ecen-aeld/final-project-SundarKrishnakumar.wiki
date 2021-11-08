@@ -19,7 +19,7 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:       | Rajat | [SPI HW setup on BBB](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/2) |
 | Sprint 1     | :heavy_check_mark:                | Rajat | [SPI character driver-Initial implementation](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/3) |
 | Sprint 1     | :heavy_check_mark:                | Sundar| [SPI low level driver-Initial implementation](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/4) |
-| Sprint 2     | :x:  | Sundar              | [Using buildroot to build image](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/1) |
-| Sprint 2     | :x:       | Rajat | [SPI HW setup on BBB](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/2) |
-| Sprint 2     | :x:                | Rajat | [SPI character driver-Initial implementation](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/3) |
-| Sprint 2     | :x:                | Sundar| [SPI low level driver-Initial implementation](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/4) |
+| Sprint 2     | :x:  | Rajat              | [Implementing device tree source](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/5) |
+| Sprint 2     | :x:       | Sundar| [Testing the initial implementation with hardware](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/6) |
+| Sprint 2     | :x:                | Rajat| [Communication with Platform Bus (character driver)](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/7) |
+| Sprint 2     | :x:                | Sundar| [Communication with Platform Bus (low level driver)](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/8) |
