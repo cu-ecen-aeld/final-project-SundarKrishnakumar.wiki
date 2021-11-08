@@ -36,6 +36,8 @@ spidev - https://github.com/torvalds/linux/blob/master/drivers/spi/spidev.c
 ### Previous assignments
 Assignment 4 (Buildroot setup)
 
+Assignment 8 (Device driver Makefile)
+
 ### Linux Device Drivers, 3rd edition
 Ch 3. Char Drivers
 
