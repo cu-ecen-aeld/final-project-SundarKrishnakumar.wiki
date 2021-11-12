@@ -9,9 +9,9 @@ Device drivers are common interfaces that provide communication between user spa
 
 
 ***Hardware Block Diagram*** <br>
-![Hardware Block Diagram](https://github.com/cu-ecen-aeld/final-project-rajatchaple/blob/simple-driver/images/aesd_fp_HW_blockdiagram.drawio.png)
+![Hardware Block Diagram](https://github.com/cu-ecen-aeld/final-project-rajatchaple/blob/main/images/aesd_fp_HW_blockdiagram.drawio.png)
 <br><br> ***Software Block Diagram*** <br>
-![Software Block Diagram](https://github.com/cu-ecen-aeld/final-project-rajatchaple/blob/simple-driver/images/Software_block_diagram.JPG)
+![Software Block Diagram](https://github.com/cu-ecen-aeld/final-project-rajatchaple/blob/main/images/Software_block_diagram.JPG)
 
 
 
