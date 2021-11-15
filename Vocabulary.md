@@ -12,6 +12,7 @@ This page contains vocabulary for some jargon used in this project.
 | DTB     |  Device Tree Blob      | 
 | GPIO     |  General Purpose Input Output     | 
 | pinctrl subsystem|  Pin control subsystem     |
+| UI |  User Interface     |
 
 
 
