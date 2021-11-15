@@ -32,6 +32,8 @@ BBB mcSPI driver - https://github.com/torvalds/linux/blob/master/drivers/spi/spi
 
 spidev - https://github.com/torvalds/linux/blob/master/drivers/spi/spidev.c 
 
+Buildroot - https://git.busybox.net/buildroot/ (Branch: 2021.02.x)
+
 # Previously Discussed Content
 ### Previous assignments
 Assignment 4 (Buildroot setup)
