@@ -23,3 +23,6 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:       | Sundar| [Testing the driver implementation with hardware](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/6) |
 | Sprint 2     | :heavy_check_mark:                | Rajat| [Communication with SPI framework (character driver)](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/7) |
 | Sprint 2     | :heavy_check_mark:                | Sundar| [Communication with Platform Bus and SPI framework (low level driver)](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/8) |
+| Sprint 3     | :x:                | Sundar| [Sysfs driver implementation](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/9) |
+| Sprint 3     | :x:                | Rajat| [Implement graphical user application](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/10) |
+
