@@ -27,5 +27,4 @@ Please use these status icons for the status column:
 | Sprint 3     | :heavy_check_mark:                | Rajat| [Implement graphical user application](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/10) |
 | Sprint 3     | :heavy_check_mark:                | Sundar| [Make a micro SD card script](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/issues/11) |
 
-micro SD card prepare script
 
