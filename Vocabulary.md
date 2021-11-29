@@ -7,6 +7,7 @@ This page contains vocabulary for some jargon used in this project.
 | SPI     |  Serial Peripheral Interface      | 
 | ADC     |  analog-to-digital converter      | 
 | Vref     |  Reference voltage for the ADC      | 
+| CHNL |  Channel     |
 | DT     |  Device Tree      | 
 | DTS     |  Device Tree Source File      | 
 | DTB     |  Device Tree Blob      | 
