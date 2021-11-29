@@ -13,6 +13,9 @@ This page contains vocabulary for some jargon used in this project.
 | GPIO     |  General Purpose Input Output     | 
 | pinctrl subsystem|  Pin control subsystem     |
 | GUI |  Graphical User Interface     |
+| USB |  Universal Serial Bus     |
+| TTL |   Transistor-Transistor Logic     |
+| MCP |  Microchip (IC vendor name)     |
 
 
 
