@@ -35,11 +35,10 @@ The video demonstrates:
 ## Challenges
 My most difficult challenge when implementing this project were:
 * Reading and understanding Linux source code was a challenge. It was my plan to study code written by other experienced developers to learn to write better code. Understanding others' code quickly and fully is essential; it will really help while doing peer reviews.
-* Understanding how the display/video/graphics applications work in BeagleBoneBlack+Linux was a challenge. Learnt about Linux DRM subsystem, FBDEV. Also learnt about the HDMI framer chip (TDA19988) in BBB. I came across these while working on setting up X11 for BBB.
+* Making the SD card script - I have handled multiple important failure cases that can happen while using an SD card memory device.
+* Understanding how the display/video/graphics applications work in BeagleBoneBlack+Linux was a challenge. Learned about Linux DRM subsystem, FBDEV. Also learned about the HDMI framer chip (TDA19988) in BBB. I came across these while working on setting up X11 for BBB.
 Framer chip: https://krtkl.com/uploads/piSmasher-supplement.pdf, https://www.raspberry-pi-geek.com/Archive/2013/02/HDMI-and-the-BeagleBone-Black-Multimedia-Environment
 Framebuffers - DRM, FBDEV - https://www.youtube.com/watch?v=LbDOCJcDRoo
-
-* Making the SD card script - I have handled multiple important failure cases that can happen while using an SD card memory device.
 
 ## Lessons Learned
 The most important topics I learned from this project were:
