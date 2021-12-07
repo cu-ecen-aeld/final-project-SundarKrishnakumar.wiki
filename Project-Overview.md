@@ -70,4 +70,4 @@ Sundar Krishnakumar (Role: Embedded SW engineer) | Sundar.Krishnakumar@colorado.
 [Link](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/wiki/Project-Schedule)
 
 # Student Video Demos
-[Link](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/wiki/Project-Schedule)
+[Link](https://github.com/cu-ecen-aeld/final-project-SundarKrishnakumar/wiki/Final-Project-Video)
