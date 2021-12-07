@@ -31,6 +31,7 @@ The video demonstrates:
 * SPI low-level driver - Simple driver
 * SPI low-level driver - Advanced driver
 * Micro SD card script - A script that can prepare the SD card.
+* Extra credit work
 
 ## Challenges
 My most difficult challenge when implementing this project were:
