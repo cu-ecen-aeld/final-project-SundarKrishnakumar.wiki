@@ -24,7 +24,7 @@ The most important topics I learned from this project were:
 * ...
 
 # Sundar's Video Outline
-See <TODO: insert a link to video>
+Video link: https://drive.google.com/drive/folders/1E5ski1nPDF7nWf5SHZJ2Wu-AdRNe5JVw?usp=sharing
 
 The video demonstrates:
 * Setup of buildroot environment for BeagleBoneBlack
