@@ -2,6 +2,10 @@
 
 Device drivers are common interfaces that provide communication between user space or any upper-layer code and the physical hardware. In Linux, commonly, device drivers are in the form of Loadable Kernel Modules (LKM). This project aims to document how the driver code re-usability can be improved and how driver code can be written in a decoupled manner by using some features of Linux. The project uses 'SPI Device driver' as a case study to document the learnings.
 
+***Other goals***
+1. To implement sysfs driver in order to support multi-channel IO device.
+2. To create a generic python GUI application to provide a graphical view of data for any connected device.
+
 ***Motivation***
 1. To understand the use of Device Tree (DT) in writing re-usable driver codes.
 2. To understand the use of Linux frameworks (e.g. SPI framework) in writing decoupled driver code.
