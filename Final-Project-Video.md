@@ -4,24 +4,30 @@ This page provides an overview of Rajat And Sundar's contribution to the AESD Fi
 
 
 # Rajat's Video Outline
-See <TODO: insert a link to video>
+Video link: https://drive.google.com/drive/folders/1C_2OQnL9zd84KoBEjS53dLqTslY20GXy?usp=sharing
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Reason behind adding device tree and SPI framework functionality
+* Development of a GUI using python on host PC
+* Showing configuration in GUI to make it compatible for different sysfs attributes
+* Extra credit
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
+* Device Tree compatibility strings
+     In device tree, compatibility string acts differently for low level driver and a char driver. comma character "," in low level driver behaves normally. However for char driver, it acts as a string separater. Also, guidelines say to use 'manufacturer, chip' format for the compatibility string.  
+This caused that probe function wasnt getting invoked for the adc char driver.
+
 * Challenge 2
-* ...
+* tkinter performance
+     While implementing serial interface in tkinter, I noticed that response of text box (which was used to show serial logs and interaction) was not good. I had to switch back to pyqt framework to resolve this performance challenge. For tkinter there was noticeable lag because of this.
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
+* Linux source code helped in understanding the device tree structure which I used uin developing device tree.
+* I got in general understanding of how generic drivers are written to have compatibility across different platforms.
+* I also learn about developing a GUI and especially serial terminal within a GUI to have communication with the target hardware.
+* Learnt about getting raw data and showing it in intuitive form using pyqtgraph
 
 # Sundar's Video Outline
 Video link: https://drive.google.com/drive/folders/1E5ski1nPDF7nWf5SHZJ2Wu-AdRNe5JVw?usp=sharing
