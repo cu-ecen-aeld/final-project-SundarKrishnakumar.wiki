@@ -18,7 +18,6 @@ My most difficult challenge when implementing this project were:
      In device tree, compatibility string acts differently for low level driver and a char driver. comma character "," in low level driver behaves normally. However for char driver, it acts as a string separater. Also, guidelines say to use 'manufacturer, chip' format for the compatibility string.  
 This caused that probe function wasnt getting invoked for the adc char driver.
 
-* Challenge 2
 * tkinter performance
      While implementing serial interface in tkinter, I noticed that response of text box (which was used to show serial logs and interaction) was not good. I had to switch back to pyqt framework to resolve this performance challenge. For tkinter there was noticeable lag because of this.
 
